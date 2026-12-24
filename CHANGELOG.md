@@ -1,3 +1,9 @@
+## 3.2.0
+
+- Updates the minimum supported SDK version to Flutter 3.44/Dart 3.12.
+- Migrates to built-in Kotlin (requires AGP 9+).
+- Fixes nullable `requestedPermissions` when compiling with SDK 35+.
+
 ## 3.1.1
 
 - fix startup crash issue for some Android devices.
